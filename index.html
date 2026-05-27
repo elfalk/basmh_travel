@@ -1,0 +1,1587 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+   <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بصمة - خدمات التأشيرات</title>
+
+<!-- أيقونة علامة التبويب -->
+<link rel="icon" type="image/x-icon" href="icon/b.png">
+
+<!-- وصف الموقع لمحركات البحث -->
+<meta name="description" content="موقع بصمة يقدم خدمات التأشيرات للسعودية، الإمارات، البحرين، عمان، قطر وتركيا. اطلب تأشيرتك الآن بسهولة واحترافية.">
+
+<!-- كلمات مفتاحية تساعد في الظهور -->
+<meta name="keywords" content="تأشيرة, السعودية, الإمارات, البحرين, عمان, قطر, تركيا, خدمات تأشيرات, فيزا, سفر, موقع بصمة">
+
+<!-- اسم صاحب الموقع -->
+<meta name="author" content=" يوسف البدري">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<!-- خطوط Google -->
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700&family=Tajawal:wght@200;300;400;500;700&family=Aref+Ruqaa+Ink&display=swap" rel="stylesheet">
+
+<!-- أيقونات Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary-color: #e9e9e9;
+            --secondary-color: #D4AF37;
+            --accent-color: #0f0f0f;
+            --logo-orange: #FF6B35;
+            --logo-red: #E63946;
+            --logo-gradient: linear-gradient(135deg, #FF6B35, #E63946);
+            --light-color: #edf0df;
+            --dark-color: #212529;
+            --text-color: #ece8e3;
+            --border-radius: 8px;
+            --box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            --transition: all 0.3s ease;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Cairo', 'Tajawal', sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+            background-color: #0e0d0d;
+        }
+        
+        h1, h2, h3, h4 {
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+        
+        a {
+            text-decoration: none;
+            color: var(--primary-color);
+            transition: var(--transition);
+        }
+        
+        /* التصميم العام */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        section {
+            padding: 60px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        
+        .section-title:after {
+            content: "";
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--logo-gradient);
+            border-radius: 2px;
+        }
+
+        .section-title h2 {
+    text-align: center;
+}
+
+.main-word {
+    color: #FF6B35;
+    font-weight: bold;
+}
+        
+        /* شريط التنقل - تم التعديل لجعله أصغر حجماً */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(33, 27, 27, 0.548);
+            z-index: 1000;
+            transition: all 0.3s ease;
+            padding: 8px 0; /* تم تقليل الحشوة لجعل الشريط أصغر */
+        }
+        
+        .navbar.scrolled {
+            background: rgba(250, 72, 2, 0.185);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+        }
+        
+        .navbar-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 15px;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-icon {
+            width: 50px;
+            height: 40px;
+            background: var(--text-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: 10px;
+            position: relative;
+            box-shadow: 0 4px 15px rgba(14, 13, 13, 0.3);
+            transition: var(--transition);
+            overflow: hidden;
+        }
+        
+        .logo-icon:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(255, 107, 53, 0.4);
+        }
+        
+        .logo-image {
+            width: 50px;
+            height: 50px;
+            object-fit: contain;
+            filter: brightness(1.1) contrast(1.1);
+            transition: var(--transition);
+        }
+        
+        .logo-icon:hover .logo-image {
+            transform: scale(1.5);
+        }
+     .logo-text {
+    font-size: 2.5rem;
+    font-weight: 700;
+    font-family: 'Aref Ruqaa Ink', sans-serif;
+    background: linear-gradient(270deg, #f5f5dc, #FF6B35, #f5f5dc);
+    background-size: 600% 600%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shine 5s ease infinite;
+}
+.logo-text:hover {
+    transform: scale(1.1);
+}
+
+@keyframes shine {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}.call-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #FF6B35;
+  padding: 12px;
+    border-radius: 50%;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    width: 50px;
+    height: 50px;
+}
+
+.call-icon svg {
+    height: 1.8rem;
+    vertical-align: middle;
+    transition: transform 0.3s ease;
+}
+
+.call-icon svg:hover {
+    transform: scale(1.2);
+}
+        
+      /* Navbar container - تم التعديل لجعل القوائم أفقية ومضغوطة */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 8px 40px; /* تم تقليل الحشوة */
+    box-sizing: border-box;
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    margin: 0; /* تم إزالة الهوامش الزائدة */
+    padding: 0;
+}
+
+.nav-links li {
+    margin: 0 15px; /* تم تقليل المسافة بين العناصر */
+}
+
+.nav-links a {
+    font-weight: 600;
+    font-size: 0.85rem; /* تم تصغير حجم الخط */
+    position: relative;
+    color: #f5f5dc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    padding: 5px 0; /* إضافة حشوة صغيرة */
+}
+
+.nav-links a:after {
+    content: "";
+    position: absolute;
+    bottom: -3px; /* تم تقليل المسافة */
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #f1f1f1d8;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #FF6B35;
+}
+
+.nav-links a:hover:after {
+    width: 100%;
+}
+
+.mobile-menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: white;
+    padding: 5px;
+}
+
+        /* القسم الرئيسي */
+        .hero {
+            background: url('basmh.svg') no-repeat center center/cover;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 90vh;
+            min-height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #131212;
+            padding-top: 60px;
+            position: relative;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            padding: 0 15px;
+        }
+        
+        .hero h1 {
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, #f5f0d9, #ffffff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 2px 4px rgba(241, 239, 239, 0.5);
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            background: linear-gradient(45deg, #f5f0d9, #f1e2d4);
+            text-shadow: 0 1px 3px rgba(241, 239, 239, 0.5);
+            padding: 12px 20px;
+            border-radius: 50px;
+            display: inline-block;
+            white-space: nowrap;
+        }
+        
+        /* زر جديد في أسفل اليمين */
+     .hero-btn {
+            position: absolute;
+            bottom: 40px;
+            right: 40px;
+            height: 50px;
+            width: 200px;
+            background-color: transparent;
+            cursor: pointer;
+            border: 2px solid #f5f5dc;
+            overflow: hidden;
+            border-radius: 30px;
+            color: #f5f5dc;
+            transition: all 0.5s ease-in-out;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            letter-spacing: 1px;
+            z-index: 10;
+        }
+        
+        .hero-btn::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            transition: all 0.5s ease-in-out;
+            background-color: #f5f5dc;
+            border-radius: 30px;
+            visibility: hidden;
+            height: 10px;
+            width: 10px;
+            z-index: -1;
+        }
+        
+        .hero-btn:hover {
+            box-shadow: 1px 1px 30px #f5f5dc;
+            color: #333;
+            border: none;
+        }
+        
+        .hero-btn:hover::after {
+            visibility: visible;
+            transform: scale(100) translateX(2px);
+        }
+        
+        /* زر "طلب لوحة موزع" - تم تعديله ليشبه زر الهيدر */
+        .partner-btn {
+            height: 50px;
+            width: 200px;
+            background-color: transparent;
+            cursor: pointer;
+            border: 2px solid #f5f5dc;
+            overflow: hidden;
+            border-radius: 30px;
+            color: #f5f5dc;
+            transition: all 0.5s ease-in-out;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            letter-spacing: 1px;
+            z-index: 10;
+            margin: 0 auto; /* توسيط الزر */
+        }
+        
+        .partner-btn::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            transition: all 0.5s ease-in-out;
+            background-color: #f5f5dc;
+            border-radius: 30px;
+            visibility: hidden;
+            height: 10px;
+            width: 10px;
+            z-index: -1;
+        }
+        
+        .partner-btn:hover {
+            box-shadow: 1px 1px 30px #f5f5dc;
+            color: #333;
+            border: none;
+        }
+        
+        .partner-btn:hover::after {
+            visibility: visible;
+            transform: scale(100) translateX(2px);
+        }
+        
+        .featured-services {
+            background-color: #0f0f0f;
+            padding: 60px 0;
+        }
+
+        .countries-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .country-item {
+            text-align: center;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .country-circle {
+            width: 130px;
+            height: 130px;
+            margin: 0 auto 15px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 3px solid transparent;
+            background: linear-gradient(45deg, #FF6B35, #E63946) border-box;
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .country-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            transition: var(--transition);
+        }
+
+        .country-item:hover .country-circle {
+            transform: scale(1.1);
+            box-shadow: 0 0 20px rgba(255, 107, 53, 0.7);
+        }
+
+        .country-item:hover .country-circle img {
+            transform: scale(1.05);
+        }
+
+        .soon-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            color: #FF6B35;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            border-radius: 50%;
+        }
+
+        .country-name {
+            color: #f5f5dc;
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-top: 10px;
+            transition: var(--transition);
+        }
+
+        .country-item:hover .country-name {
+            color: #FF6B35;
+        }
+        
+        /* قسم من نحن */
+        .about {
+            background: #0f0f0f;
+        }
+
+        .about-content {
+            display: flex;
+            color: #fdfcf0;
+            align-items: center;
+            gap: 30px;
+        }
+        
+        .about-text {
+            flex: 1;
+            color: #fffbf4;
+            padding: 20px;
+        }
+        
+        .about-text h3 {
+            font-size: 1.8rem;
+            color: #FF6B35;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .about-text h3:after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: var(--logo-gradient);
+        }
+        
+        .about-text h4 {
+            font-size: 1.3rem;
+            color: #f5f5dc;
+            margin: 25px 0 15px;
+        }
+        
+        .about-text p {
+            margin-bottom: 15px;
+            font-size: 1rem;
+            line-height: 1.8;
+        }
+        
+        .about-text ul {
+            list-style: none;
+            margin: 20px 0;
+        }
+        
+        .about-text ul li {
+            margin-bottom: 10px;
+            position: relative;
+            padding-right: 30px;
+        }
+        
+        .about-text ul li i {
+            color: #FF6B35;
+            margin-left: 10px;
+            position: absolute;
+            right: 0;
+        }
+        
+        .about-image {
+            flex: 1;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--box-shadow);
+            position: relative;
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        
+        .about-image:hover img {
+            transform: scale(1.05);
+        }
+        
+        .image-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .image-overlay h4 {
+            color: #FF6B35;
+            margin-bottom: 5px;
+            font-size: 1.3rem;
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        .contact-info {
+    margin-top: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.contact-info {
+    margin-top: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #ffffff, rgba(250, 124, 20, 0.8));
+    color: #000;
+    padding: 12px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    flex: 1;
+    min-width: 200px;
+    transition: 0.3s ease;
+    position: relative;
+    font-weight: 700;
+    text-align: center;
+}
+
+.contact-item:hover {
+    box-shadow: 0 0 15px 4px rgba(250, 124, 20, 0.9), var(--box-shadow);
+    transform: scale(1.02);
+    z-index: 2;
+}
+        
+        .contact-icon {
+            background: var(--primary-color);
+            color: white;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: 12px;
+            font-size: 1.1rem;
+        }
+        
+        /* زر طلب لوحة موزع */
+        .partner-btn-container {
+            text-align: center;
+            margin-top: 30px;
+        }
+        
+        /* قسم الأسئلة الشائعة */
+      .faq {
+    background-color: #0f0f0f;
+}
+
+.faq-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    margin-bottom: 12px;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--box-shadow);
+    background: linear-gradient(135deg, rgba(250, 124, 20, 0.8), #1a1a1a);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.faq-item:hover {
+    box-shadow: 0 0 20px 6px rgba(250, 123, 20, 0.438), var(--box-shadow);
+    transform: scale(1.01);
+    z-index: 2;
+}
+
+.faq-question {
+    background: transparent;
+    color: #ffffff;
+    padding: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1rem;
+    position: relative;
+     box-shadow: 0 0 20px 5px rgba(250, 124, 20, 0.9), var(--box-shadow);
+}
+
+.faq-question span {
+    color: #FA7C14;
+}
+
+.faq-question:after {
+    content: "+";
+    font-size: 1.3rem;
+    color: #ffffff;
+}
+
+.faq-item.active .faq-question:after {
+    content: "-";
+}
+
+.faq-answer {
+    padding: 0 15px;
+    max-height: 0;
+    overflow: hidden;
+    transition: var(--transition);
+    font-size: 0.95rem;
+    background: #ffffff;
+    color: #0f0f0f;
+}
+
+.faq-item.active .faq-answer {
+    padding: 15px;
+    max-height: 500px;
+}
+        
+        /* قسم آراء العملاء */
+        .testimonials {
+            background: #0f0f0f;
+        }
+        
+       .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 25px;
+}
+
+.testimonial-card {
+    background: white;
+    border-radius: var(--border-radius);
+    padding: 25px;
+    box-shadow: var(--box-shadow);
+    position: relative;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+    box-shadow: 0 0 15px 4px rgba(250, 124, 20, 0.5), var(--box-shadow);
+    transform: scale(1.02);
+    z-index: 2;
+}
+
+.testimonial-card:before {
+    content: "“";
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    font-size: 4rem;
+    color: rgba(93, 57, 84, 0.1);
+    font-family: Georgia, serif;
+    line-height: 1;
+}
+
+.testimonial-text {
+    color: #333;
+    margin-bottom: 15px;
+    font-style: italic;
+    line-height: 1.7;
+    font-size: 0.95rem;
+}
+
+.client-info {
+    color: #555;
+}
+
+.client-name {
+    font-weight: bold;
+    color: #222;
+}
+        
+        .rating {
+            color: var(--secondary-color);
+            font-size: 1.1rem;
+            margin-bottom: 12px;
+        }
+        
+        /* تذييل الصفحة */
+        footer {
+            background: #0f0f0f;
+            color: rgb(252, 255, 227);
+            padding: 30px 0 15px;
+        }
+        
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 30px;
+            margin-bottom: 25px;
+        }
+        
+        .footer-column {
+            flex: 1;
+            min-width: 220px;
+        }
+        
+        .footer-column h3 {
+            color: #ff9027d5;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+        
+        .footer-column ul {
+            list-style-type: none;
+            
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+        }
+        
+        .footer-column ul li a {
+            color: rgba(248, 248, 218, 0.8);
+            transition: var(--transition);
+        }
+        
+        .footer-column ul li a:hover {
+            color: rgb(226, 131, 6);
+            padding-right: 5px;
+        }
+        
+        .social-icons {
+            display: flex ;
+            gap: 12px;
+            margin-top: 15px;
+        }
+        
+        .social-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: rgb(248, 242, 207);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+            font-size: 1rem;
+        }
+        
+        .social-icon:hover {
+            background: #e27c07;
+            transform: translateY(-3px);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 15px;
+            border-top: 1px solid rgba(238, 131, 9, 0.514);
+            font-size: 0.85rem;
+            color: rgb(241, 122, 10);
+        }
+        
+        /* زر الواتساب العائم */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 25px;
+            left: 25px;
+            width: 55px;
+            height: 55px;
+            background-color: #25d366;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            z-index: 100;
+            transition: var(--transition);
+            animation: pulse 2s infinite;
+        }
+        
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        
+        /* التصميم المتجاوب */
+        @media (max-width: 1200px) {
+            .container {
+                max-width: 95%;
+            }
+        }
+        
+        @media (max-width: 992px) {
+            .container {
+                padding: 0 15px;
+            }
+            
+            .about-content {
+                flex-direction: column;
+                gap: 30px;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+                padding: 10px 18px;
+            }
+            
+            .countries-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 20px;
+            }
+            
+            .nav-links {
+                margin-right: 0;
+            }
+            
+            .nav-links li {
+                margin: 0 15px;
+            }
+        
+
+     @media (max-width: 900px) {
+    .navbar-container {
+        padding: 10px;
+        flex-direction: column;
+    }
+
+
+    .nav-links {
+        position: static;
+        width: 100%;
+        height: auto;
+        background: transparent;
+        flex-direction: row;   /* الكلمات جنب بعض */
+        justify-content: center;
+        flex-wrap: nowrap;       /* لو الشاشة صغيرة الكلمات تنزل سطر جديد */
+        gap: 5px;             /* مسافة بين اللينكات */
+    }
+
+    .nav-links li {
+        margin: 0;             /* شيل المارجن الكبير */
+    }
+
+    .nav-links a {
+        display: inline-block;
+        padding: 6px 6px;
+        font-size: 0.7rem;
+        border-bottom: none;
+         white-space: nowrap; /* يمنع ان الكلمات تنزل سطر جديد */
+    }
+
+    .mobile-menu-btn {
+        display: none;
+    }
+
+    .logo-text {
+        font-size: 2rem;
+    }
+
+     .hero {
+        background-size: contain;   /* الصورة كاملة */
+        background-position: bottom center; /* الصورة على اليمين */
+        height: auto;            /* نخلي الارتفاع حسب محتوى الصورة */
+        min-height: 335px;          /* ارتفاع أدنى عشان الشكل مايبقاش صغير قوي */
+           
+
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+        padding: 10px 15px;
+        white-space: normal;
+    }
+
+    .hero-btn {
+        margin-top: 20px;   /* يخلي الزر تحت الهيدر */
+        display: inline-block;
+        padding: 12px 25px;
+        width: auto;
+    }
+}
+
+            
+            
+            .section-title {
+                font-size: 1.4rem;
+                margin-bottom: 30px;
+            }
+            
+            .countries-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 15px;
+            }
+            
+            .country-circle {
+                width: 110px;
+                height: 110px;
+            }
+            
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+            
+            .footer-content {
+                flex-direction: column;
+                gap: 25px;
+            }
+            
+            .contact-item {
+                min-width: 100%;
+            }
+            
+            .partner-btn {
+                padding: 12px 25px;
+                font-size: 1rem;
+            }
+    
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 1.5rem;
+            }
+            
+            .hero p {
+                font-size: 0.95rem;
+                margin-bottom: 25px;
+            }
+            
+            .section-title {
+                font-size: 1.3rem;
+            }
+            
+            .hero-btn {
+                width: 90%;
+                font-size: 1rem;
+                padding: 10px 20px;
+            }
+            
+            .countries-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px;
+            }
+            
+            .country-circle {
+                width: 100px;
+                height: 100px;
+            }
+            
+            .country-name {
+                font-size: 1rem;
+            }
+            
+            .about-image {
+                margin-top: 15px;
+            }
+            
+            .whatsapp-float {
+                width: 45px;
+                height: 45px;
+                font-size: 1.5rem;
+                bottom: 20px;
+                left: 20px;
+            }
+            
+            .nav-links {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .nav-links li {
+                margin: 5px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- شريط التنقل - تم تعديله ليكون أصغر حجماً -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container container">
+            
+            
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-links">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#featured-services">الخدمات</a></li>
+                <li><a href="#contracts">عقود العمل</a></li>
+                <li><a href="#about">من نحن</a></li>
+                <li><a href="index.html">الأسئلة الشائعة</a></li>
+                <li><a href="#testimonials">آراء العملاء</a></li>
+                <li><a href="#contact">اتصل بنا</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- القسم الرئيسي -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+                    
+        <!-- زر جديد في أسفل اليمين -->
+        <a href="forma.index" class="hero-btn">شوف الخدمات</a>
+    </section>
+    
+    <!-- قسم الخدمات المميزة - الدول -->
+    <section class="featured-services" id="featured-services">
+        <div class="container">
+            <div class="section-title">
+                <h2><span class="main-word">خدماتنا المميزة</span></h2>
+                <p>اختر الدولة التي ترغب في السفر إليها</p>
+            </div>
+            
+            <div class="countries-grid">
+                <div class="country-item" onclick="openWhatsApp('السعودية')">
+                    <div class="country-circle">
+                        <img src="icon/1.png" alt="السعودية">
+                    </div>
+                    <div class="country-name">السعودية</div>
+                </div>
+                
+                <div class="country-item" onclick="openWhatsApp('الإمارات')">
+                    <div class="country-circle">
+                        <img src="icon/5.png" alt="الإمارات">
+                    </div>
+                    <div class="country-name">الإمارات</div>
+                </div>
+                
+                <div class="country-item" onclick="openWhatsApp('عمان')">
+                    <div class="country-circle">
+                        <img src="icon/2.png" alt="عمان">
+                    </div>
+                    <div class="country-name">عمان</div>
+                </div>
+                
+                <div class="country-item" onclick="openWhatsApp('قطر')">
+                    <div class="country-circle">
+                        <img src="icon/3.png" alt="قطر">
+                    </div>
+                    <div class="country-name">قطر</div>
+                </div>
+                
+                <div class="country-item" onclick="openWhatsApp('البحرين')">
+                    <div class="country-circle">
+                        <img src="icon/4.png" alt="البحرين">
+                    </div>
+                    <div class="country-name">البحرين</div>
+                </div>
+                
+                <div class="country-item" onclick="openWhatsApp('تركيا')">
+                    <div class="country-circle">
+                        <img src="icon/6.png" alt="تركيا">
+                    </div>
+                    <div class="country-name">تركيا</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم العقود -->
+    <section class="featured-services" id="contracts">
+        <div class="container">
+            <div class="section-title">
+                <h2><span class="main-word">عقود العمل</span></h2>
+                <p>اختر الدولة التي ترغب في الحصول على عقد عمل بها</p>
+            </div>
+            
+            <div class="countries-grid">
+                <div class="country-item" onclick="openWhatsApp('عقد عمل - الإمارات')">
+                    <div class="country-circle">
+                        <img src="icon/5.png" alt="عقد عمل الإمارات">
+                    </div>
+                    <div class="country-name">الإمارات</div>
+                </div>
+                
+                <div class="country-item" onclick="openWhatsApp('عقد عمل - عمان')">
+                    <div class="country-circle">
+                        <img src="icon/2.png" alt="عقد عمل عمان">
+                    </div>
+                    <div class="country-name">عمان</div>
+                </div>
+                
+                <div class="country-item" onclick="openWhatsApp('عقد عمل - روسيا')">
+                    <div class="country-circle">
+                        <img src="http://static.photos/travel/200x200/7" alt="عقد عمل روسيا">
+                    </div>
+                    <div class="country-name">روسيا</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الدول الأوروبية -->
+    <section class="featured-services" id="european-countries">
+        <div class="container">
+            <div class="section-title">
+                <h2><span class="main-word">الدول الاخري</span></h2>
+                <p>اختر الدولة التي ترغب في السفر إليها</p>
+            </div>
+            
+            <div class="countries-grid">
+                <div class="country-item" onclick="openWhatsApp('ألمانيا')">
+                    <div class="country-circle">
+                        <img src="http://static.photos/travel/200x200/1" alt="ألمانيا">
+                    </div>
+                    <div class="country-name">ألمانيا</div>
+                </div>
+                
+                <div class="country-item" onclick="openWhatsApp('فرنسا')">
+                    <div class="country-circle">
+                        <img src="http://static.photos/travel/200x200/2" alt="فرنسا">
+                    </div>
+                    <div class="country-name">فرنسا</div>
+                </div>
+                
+                <div class="country-item" onclick="openWhatsApp('إيطاليا')">
+                    <div class="country-circle">
+                        <img src="http://static.photos/travel/200x200/3" alt="إيطاليا">
+                    </div>
+                    <div class="country-name">إيطاليا</div>
+                </div>
+                
+                <div class="country-item" onclick="openWhatsApp('إسبانيا')">
+                    <div class="country-circle">
+                        <img src="http://static.photos/travel/200x200/4" alt="إسبانيا">
+                    </div>
+                    <div class="country-name">إسبانيا</div>
+                </div>
+                
+                <div class="country-item" onclick="openWhatsApp('هولندا')">
+                    <div class="country-circle">
+                        <img src="http://static.photos/travel/200x200/5" alt="هولندا">
+                    </div>
+                    <div class="country-name">هولندا</div>
+                </div>
+                
+                <div class="country-item" onclick="openWhatsApp('بلجيكا')">
+                    <div class="country-circle">
+                        <img src="http://static.photos/travel/200x200/6" alt="بلجيكا">
+                    </div>
+                    <div class="country-name">بلجيكا</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- قسم من نحن -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2><span class="main-word">من نحن</span></h2>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>بصمة: بوابتك الآمنة لعالم السفر</h3>
+                    <p>نحن في بصمة نقدم حلولاً متكاملة لخدمات التأشيرات والسفر، معتمدين على شبكة واسعة من العلاقات مع المكاتب المرخصة والمعتمدة من السفارات حول العالم.</p>
+                    
+                    
+                    <h4>قيمنا</h4>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> المصداقية والشفافية</li>
+                        <li><i class="fas fa-check-circle"></i> الاحترافية والخبرة</li>
+                        <li><i class="fas fa-check-circle"></i> الالتزام بالمواعيد</li>
+                        <li><i class="fas fa-check-circle"></i> خدمة العملاء المتميزة</li>
+                        <li><i class="fas fa-check-circle"></i> الحلول المبتكرة</li>
+                    </ul>
+                    
+                 
+                </div>
+                
+                <div class="about-image">
+                    <img src="http://static.photos/office/640x360/1" alt="فريق بصمة">
+                    <div class="image-overlay">
+                        <h4>فريق بصمة المحترف</h4>
+                        <p>خبراء في مجال السفر والتأشيرات</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- قسم كن شريكا لنا -->
+    <section class="featured-services" id="partners">
+        <div class="container">
+            <div class="section-title">
+                <h2><span class="main-word">كن شريكا لنا</span></h2>
+                <p>انضم إلى شبكة موزعينا المعتمدين واحصل على مميزات حصرية</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>لماذا تصبح موزعًا معتمدًا لـ بصمة؟</h3>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> عمولات تنافسية على كل معاملة</li>
+                        <li><i class="fas fa-check-circle"></i> دعم فني وإداري كامل</li>
+                        <li><i class="fas fa-check-circle"></i> مواد تسويقية مجانية</li>
+                        <li><i class="fas fa-check-circle"></i> تدريب متخصص على المنتجات والخدمات</li>
+                        <li><i class="fas fa-check-circle"></i> متابعة مستمرة للأداء</li>
+                    </ul>
+                    
+                    <!-- زر طلب لوحة موزع - تم تعديل تصميمه ليشبه زر الهيدر -->
+                    <div class="partner-btn-container">
+                        <button class="partner-btn" onclick="openWhatsApp('طلب لوحة موزع')">
+                            <i class="fas fa-user-tie"></i>
+                            طلب لوحة موزع
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <img src="icon/356.gif" alt="شركاء بصمة">
+                    <div class="image-overlay">
+                        <h4>شبكة موزعينا المعتمدين</h4>
+                        <p>انضم إلى شبكتنا الممتدة في 15 دولة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الأسئلة الشائعة -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-title">
+                <h2><span class="main-word">الأسئلة المتكررة</span></h2>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">هل الأسعار دي شاملة حجز الطيران والفندق </div>
+                    <div class="faq-answer">
+                        <p>لا,الاسعار تشمل سعر التاشيره فقط</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">ما هي طرق الدفع ,والعملة؟</div>
+                    <div class="faq-answer">
+                        <p>متاح الدفع بجميع الطرق المحلية،والعالميه  بجميع عملات العالم.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">إزاي أقدّم على الخدمة؟</div>
+                    <div class="faq-answer">
+                        <p>كل خدمة يوجد بجانبها زر "اطلب الآن" سينقلك مباشرة إلى الدردشة على واتساب مع فريق خدمة العملاء.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">هل في تقسيط للدفع؟</div>
+                    <div class="faq-answer">
+                        <p>حاليًا لا نوفر خدمة التقسيط، ولكن قريبًا سنوفر طرق سداد مرنة تناسب جميع العملاء.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- قسم آراء العملاء -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2><span class="main-word">آراء عملائنا</span></h2>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"أسرع مكتب قدمت معاه تأشيرة، شكراً بصمة ❤️. تعامل محترف وخدمة ممتازة، استلمت تأشيرتي خلال 48 ساعة فقط!"</p>
+                    <div class="client-info">
+                        <p class="client-name">ا.سمر البدري</p>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"سافرت للإمارات في أقل من 3 أيام! ما كنت أتوقع إن الموضوع يكون سهل وسريع كده. شكراً لكم على المجهود الرائع."</p>
+                    <div class="client-info">
+                        <p class="client-name">يوسف عيد</p>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"خدمة ممتازة وسريعة، فريق العمل متعاون ومتابعة رائعة. أسعارهم مناسبة وجودة الخدمة ممتازة. أنصح الجميع بالتعامل مع بصمة."</p>
+                    <div class="client-info">
+                        <p class="client-name">محمود رمضان</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- تذييل الصفحة -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>عن بصمة</h3>
+<p>نسعى لتقديم خدمات تأشيرات موثوقة باحترافية واهتمام بكل التفاصيل.
+بصمتك... أمانة.</p>                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#featured-services">الخدمات</a></li>
+                        <li><a href="#contracts">عقود العمل</a></li>
+                        <li><a href="#about">من نحن</a></li>
+                        <li><a href="#faq">الأسئلة الشائعة</a></li>
+                        <li><a href="#testimonials">آراء العملاء</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>تواصل معنا</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 01018516175</li>
+                        <li><i class="fas fa-phone"></i> 01143788283</li>
+                        <li><i class="fas fa-phone"></i> 01099574077</li>
+                        <li><i class="fas fa-envelope"></i> visa@basmh.online</li>
+                        <li><i class="fas fa-map-marker-alt"></i> North 90th Street, Fifth Settlement, New Cairo,Egypt</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                &copy; 2023 بصمة - جميع الحقوق محفوظة
+            </div>
+        </div>
+    </footer>
+    
+    <!-- زر الواتساب العائم -->
+    <a href="https://wa.me/201018516175" target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+
+    <!-- JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+            
+            // Scroll animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+            
+            document.querySelectorAll('.service-card, .testimonial-card, .country-item').forEach(item => {
+                item.style.opacity = '0';
+                item.style.transform = 'translateY(30px)';
+                item.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(item);
+            });
+            
+            // Mobile menu functionality
+            const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+            const navLinks = document.querySelector('.nav-links');
+            
+            if (mobileMenuBtn) {
+                mobileMenuBtn.addEventListener('click', function() {
+                    navLinks.classList.toggle('active');
+                    this.querySelector('i').classList.toggle('fa-bars');
+                    this.querySelector('i').classList.toggle('fa-times');
+                });
+            }
+            
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navLinks.classList.remove('active');
+                    if (mobileMenuBtn) {
+                        mobileMenuBtn.querySelector('i').classList.add('fa-bars');
+                        mobileMenuBtn.querySelector('i').classList.remove('fa-times');
+                    }
+                });
+            });
+            
+            // FAQ functionality
+            const faqItems = document.querySelectorAll('.faq-item');
+            faqItems.forEach(item => {
+                const question = item.querySelector('.faq-question');
+                question.addEventListener('click', () => {
+                    item.classList.toggle('active');
+                });
+            });
+            
+            // Navbar scroll effect
+            const navbar = document.getElementById("navbar");
+            let prevScrollPos = window.pageYOffset;
+
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+
+                let currentScrollPos = window.pageYOffset;
+                if (prevScrollPos < currentScrollPos) {
+                    navbar.style.top = "-80px";
+                } else {
+                    navbar.style.top = "0";
+                }
+                prevScrollPos = currentScrollPos;
+            });
+        });
+        
+        // فتح رابط واتساب مع نص الخدمة المطلوبة
+        function openWhatsApp(serviceName) {
+            const phone = '201018516175';
+            const text = `أرغب في خدمة ${serviceName}`;
+            const whatsappUrl = `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
+            window.open(whatsappUrl, '_blank');
+        }
+    </script>
+</body>
+</html>             
